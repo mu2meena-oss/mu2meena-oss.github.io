@@ -6,10 +6,10 @@ body {
 }
 
 header {
-    background-color: 1B365D;
+    background-color: #1B365D;
     color: white;
-    text-align; center;
-    padding; 40px 20px;
+    text-align: center;
+    padding: 40px 20px;
 }
 
 header h1 {
@@ -37,4 +37,40 @@ footer {
     color: white;
     text-align: center;
     padding: 15px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+nav a:hover {
+color: #F2A900;
+}
+
+img {
+    max-width: 100%;
+height: auto;
+border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.6em;
+}
+
+nav a {
+    display: block;
+    margin: 10px 0;
+}
+
+main {
+    padding: 15px;
+}
 }
